@@ -1133,6 +1133,8 @@ void HELPER(pre_smc)(CPUARMState *env, uint32_t syndrome)
          * PSCI-via-SMC as implying an EL3.
          * This handles the very last line of the previous table.
          */
+            //
+            return;
         raise_exception(env, EXCP_UDEF, syn_uncategorized(),
                         exception_target_el(env));
     }
